@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Powerful - Ram Salim</title>
+    <!-- Link the external stylesheet -->
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+    <!-- The external header will be injected here -->
+    <div id="nav-placeholder"></div>
+
+    <main class="grid">
+        <div class="info-pane">
+            <div class="top-content">
+                <h1>Powerful</h1>
+                
+                <div class="specs-list">
+                    <span>Art direction</span>
+                    <span>Web design</span>
+                    <span>Illustration</span>
+                    <span>Motion design</span>
+                    <span>Brand implementation</span>
+                </div>
+                
+                <div class="description">
+                    <p>Art direction, custom illustration, and motion design for Powerful, an AI-driven platform helping fitness studios manage clients and track growth. Working within an existing brand system, I created the hero reveal sequence to bring the brand's visual narrative to life, alongside abstracted UI loops showcasing scheduling and retention analytics.</p>
+                    <p>Made in collaboration with Studio Fine Line.</p>
+                </div>
+            </div>
+            
+            <div class="copyright desktop-copy">
+                RAM SALIM © 2026
+            </div>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-videos">
+                <video src="assets/powerful/powerful-hero.mp4" autoplay loop muted playsinline></video>
+                <video src="assets/powerful/component-1.mp4" autoplay loop muted playsinline></video>
+                <video src="assets/powerful/component-2.mp4" autoplay loop muted playsinline></video>
+            </div>
+        </div>
+
+        <div class="copyright mobile-copy">
+            RAM SALIM © 2026
+        </div>
+    </main>
+
+    <!-- Script to load the header -->
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').outerHTML = data;
+            })
+            .catch(error => console.error('Error loading the header:', error));
+    </script>
+
+    <script src="main.js"></script>
+</body>
+</html>
