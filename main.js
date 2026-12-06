@@ -1,3 +1,11 @@
+// Inject favicon globally across all pages
+(() => {
+    const favicon = document.createElement('link');
+    favicon.rel = 'icon';
+    favicon.type = 'image/svg+xml'; // Change to 'image/png' if using a PNG
+    favicon.href = 'favicon.svg';   // Change to 'favicon.png' or 'favicon.ico' to match your file
+    document.head.appendChild(favicon);
+})();
 document.addEventListener("DOMContentLoaded", () => {
     // 1. Fetch and inject the header and modal wrapper
     fetch('header.html')
